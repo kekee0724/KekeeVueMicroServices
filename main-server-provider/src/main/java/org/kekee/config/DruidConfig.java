@@ -28,8 +28,8 @@ public class DruidConfig implements WebMvcConfigurer {
         ServletRegistrationBean bean =
                 new ServletRegistrationBean(new StatViewServlet(), "/druid/*");
         Map<String, String> initParams = new HashMap<>();
-        initParams.put("loginUsername", "admin");
-        initParams.put("loginPassword", "admin");
+        initParams.put("loginUsername", System.getenv().getOrDefault("DRUID_USERNAME", "admin"));
+        initParams.put("loginPassword", System.getenv().getOrDefault("DRUID_PASSWORD", ""));
         bean.setInitParameters(initParams);
         return bean;
     }

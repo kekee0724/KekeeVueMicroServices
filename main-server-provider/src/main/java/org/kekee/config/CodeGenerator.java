@@ -74,8 +74,8 @@ public class CodeGenerator {
         dataSourceConfig.setTypeConvert(new MySqlTypeConvert());
         dataSourceConfig.setUrl("jdbc:mysql://localhost:3306/springboot-vue?characterEncoding=utf-8&serverTimezone=GMT%2B8&useSSL=false");
         dataSourceConfig.setDriverName("com.mysql.jdbc.Driver");
-        dataSourceConfig.setUsername("root");
-        dataSourceConfig.setPassword("0724");
+        dataSourceConfig.setUsername(System.getenv().getOrDefault("DB_USERNAME", "root"));
+        dataSourceConfig.setPassword(System.getenv("DB_PASSWORD"));
         mpg.setDataSource(dataSourceConfig);
 
         /**
