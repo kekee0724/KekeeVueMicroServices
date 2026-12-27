@@ -1,6 +1,6 @@
 package org.kekee.service;
 
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.baomidou.mybatisplus.spring.service.IService;
 import org.kekee.entity.User;
 
 /**

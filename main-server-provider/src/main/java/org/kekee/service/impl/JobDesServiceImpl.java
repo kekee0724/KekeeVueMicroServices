@@ -2,7 +2,7 @@ package org.kekee.service.impl;
 
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.baomidou.mybatisplus.core.toolkit.Wrappers;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import org.kekee.entity.JobDes;
 import org.kekee.mapper.JobDesMapper;
 import org.kekee.service.IJobDesService;

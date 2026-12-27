@@ -3,7 +3,6 @@ package org.kekee.controller;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import org.springframework.web.servlet.ModelAndView;
 
 /**
  * @Classname HelloController
@@ -20,8 +19,8 @@ public class HelloController {
     }
 
     @RequestMapping(value = "/")
-    public ModelAndView index(ModelAndView mv) {
-        mv.setViewName("actuator");
-        return mv;
+    public String index() {
+        // Spring Cloud Gateway is WebFlux-based; no MVC ModelAndView.
+        return "spring-cloud-gateway";
     }
 }

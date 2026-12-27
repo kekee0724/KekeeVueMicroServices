@@ -1,6 +1,5 @@
 pluginManagement {
     repositories {
-        maven { url 'https://repo.spring.io/milestone' }
         maven { url 'https://maven.aliyun.com/nexus/content/groups/public/' }
         gradlePluginPortal()
     }
@@ -18,4 +17,5 @@ include 'spring-cloud-eureka-zuul'
 include 'spring-cloud-config-server'
 include 'main-server-provider'
 include 'admin-client-custom'
-include 'vue-front'
+// vue-front (Vue 2 / webpack 3) excluded until Vue 3 migration batch; see README
+//include 'vue-front'

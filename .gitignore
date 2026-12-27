@@ -31,3 +31,5 @@
 /vue-front/build/
 /vue-front/dist/
 /vue-front/node_modules/
+.gradle-home/
+build/
