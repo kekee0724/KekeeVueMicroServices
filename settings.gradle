@@ -11,7 +11,7 @@ pluginManagement {
         }
     }
 }
-rootProject.name = 'Kekee-Vue-MicroServices'
+rootProject.name = 'recruitment-springcloud-vue'
 include 'spring-cloud-eureka-server'
 include 'spring-cloud-eureka-zuul'
 include 'spring-cloud-config-server'
