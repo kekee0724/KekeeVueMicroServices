@@ -2,7 +2,6 @@ package org.kekee;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration;
 import org.springframework.cloud.client.discovery.EnableDiscoveryClient;
 import org.springframework.cloud.config.server.EnableConfigServer;
 //import org.springframework.cloud.openfeign.EnableFeignClients;
@@ -10,7 +9,7 @@ import org.springframework.cloud.config.server.EnableConfigServer;
 /**
  * @author cocoa
  */
-@SpringBootApplication(exclude= {DataSourceAutoConfiguration.class})
+@SpringBootApplication // Boot 4 modular: no JDBC starter on classpath, DataSource auto-config absent so no exclude needed
 @EnableDiscoveryClient
 @EnableConfigServer
 public class Application {
