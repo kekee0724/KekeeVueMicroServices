@@ -1,13 +1,11 @@
 package org.kekee.mapper;
 
-import org.junit.Test;
-import org.junit.runner.RunWith;
+import org.junit.jupiter.api.Test;
 import org.kekee.entity.Firm;
 import org.kekee.entity.User;
 import org.kekee.service.IFirmService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.test.context.junit4.SpringRunner;
 
 import java.util.List;
 
@@ -16,7 +14,6 @@ import java.util.List;
  * @date 2020/4/30 14:22
  */
 
-@RunWith(SpringRunner.class)
 @SpringBootTest
 public class FirmMapperTest {
 

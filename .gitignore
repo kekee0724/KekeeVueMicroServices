@@ -33,3 +33,4 @@
 /vue-front/node_modules/
 .gradle-home/
 build/
+logs/

@@ -1,5 +1,5 @@
 plugins {
-	id 'org.springframework.boot' version '3.5.16'
+	id 'org.springframework.boot' version '4.2.1'
 	id 'io.spring.dependency-management' version '1.1.7'
 	id 'java'
 }
@@ -25,12 +25,12 @@ repositories {
 }
 
 ext {
-	set('springCloudVersion', "2025.0.3")
+	set('springCloudVersion', "2026.0.1")
 }
 
 dependencies {
 		implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-client'
-	implementation 'org.springframework.cloud:spring-cloud-starter-gateway'
+	implementation 'org.springframework.cloud:spring-cloud-starter-gateway-server-webflux'
 	developmentOnly 'org.springframework.boot:spring-boot-devtools'
 	testImplementation('org.springframework.boot:spring-boot-starter-test') {
 		exclude group: 'org.junit.vintage', module: 'junit-vintage-engine'

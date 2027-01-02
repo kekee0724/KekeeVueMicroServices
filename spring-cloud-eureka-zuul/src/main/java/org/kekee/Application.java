@@ -2,14 +2,13 @@ package org.kekee;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration;
 import org.springframework.cloud.client.discovery.EnableDiscoveryClient;
 import org.springframework.cloud.context.config.annotation.RefreshScope;
 
 /**
  * @author cocoa
  */
-@SpringBootApplication(exclude= {DataSourceAutoConfiguration.class})
+@SpringBootApplication // Boot 4 modular: no JDBC starter on classpath, DataSource auto-config absent so no exclude needed
 @EnableDiscoveryClient //启用客户端
 @RefreshScope
 public class Application {

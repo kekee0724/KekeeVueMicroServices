@@ -3,7 +3,7 @@
     <include resource="org/springframework/boot/logging/logback/base.xml"/>
     <!--    属性-->
     <!-- 设置日志输出的目录为d:/logs/springboot-logback -->
-    <property name="logDir" value="/Users/kekee/logs/springboot-logback"/>
+    <property name="logDir" value="./logs/springboot-logback"/>
     <!-- Linux下的设置：<property name="logDir" value="/var/tmp/springboot-logback"/> -->
     <!-- 日志级别-->
     <property name="logLever" value="INFO"/>
